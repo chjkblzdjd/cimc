@@ -1,0 +1,25 @@
+# Build artifacts
+*.o
+*.obj
+*.lst
+*.hex
+*.bin
+*.axf
+*.elf
+*.out
+/BootLoader/project/Objects/
+/BootLoader/project/Listings/
+/App/project/Objects/
+/App/project/Listings/
+*.uvguix.*
+*.scvd
+JLinkSettings.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp files
+*.tmp
+*.bak
+~$*
